@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ali — tout ce que je fais</title>
+<meta name="description" content="Mes sites pour les commerces, mes livres sur Amazon, mes jeux Roblox et mes projets en cours.">
+<meta property="og:title" content="Ali — tout ce que je fais">
+<meta property="og:description" content="Mes sites pour les commerces, mes livres sur Amazon, mes jeux Roblox et mes projets en cours.">
+<meta property="og:image" content="https://ali.ali-studyo.workers.dev/img/villa.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f6f5;--card:#ffffff;--ink:#23201b;--soft:#6c655a;--line:rgba(0,0,0,.09);--acc:#2f5d50;--acc2:#c0623f}
+@media (prefers-color-scheme:dark){:root{--bg:#171613;--card:#211f1b;--ink:#efe9dd;--soft:#a79f92;--line:rgba(255,255,255,.1);--acc:#7fb8a4;--acc2:#e08a66}}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:400 16px/1.55 Inter,system-ui,sans-serif}
+.w{max-width:880px;margin:0 auto;padding:0 16px}
+header{padding:56px 0 28px}
+h1{font:800 clamp(38px,8vw,64px)/1 Inter,system-ui,sans-serif;letter-spacing:-1px}
+.intro{margin-top:16px;font-size:18px;color:var(--soft);max-width:560px}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+nav a{color:var(--acc);border:1px solid var(--line);background:var(--card);padding:7px 13px;border-radius:6px;text-decoration:none;font-weight:500;font-size:14px}
+.wa{display:inline-block;margin-top:20px;background:#17694a;color:#fff;font-weight:600;padding:13px 20px;border-radius:10px;text-decoration:none}
+section{padding:34px 0;border-top:1px solid var(--line)}
+h2{font:700 26px/1.1 Inter,system-ui,sans-serif;margin-bottom:6px}
+.sub{color:var(--soft);margin-bottom:20px}
+.books{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:16px}
+.book{text-decoration:none;color:inherit}
+.book img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:4px;box-shadow:0 8px 20px rgba(0,0,0,.18);display:block;transition:transform .2s}
+.book:hover img{transform:translateY(-3px)}
+.book b{display:block;font-size:14px;font-weight:600;margin-top:10px;line-height:1.3}
+.book small{color:var(--soft);font-size:13px}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:#fff;background:var(--acc2);border-radius:4px;padding:1px 6px;margin-left:4px;vertical-align:1px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;text-decoration:none;color:inherit;display:flex;flex-direction:column}
+.card img{width:100%;height:170px;object-fit:cover;object-position:top;display:block;background:#ddd}
+.card div{padding:14px 16px 16px}
+.card b{font-size:16px}
+.card p{color:var(--soft);font-size:14px;margin-top:4px}
+.go{color:var(--acc);font-weight:600;font-size:14px;margin-top:8px;display:inline-block}
+.list{display:grid;gap:10px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:13px 16px;text-decoration:none;color:inherit}
+.row span{color:var(--soft);font-size:14px}
+.row i{font-style:normal;color:var(--acc);font-weight:600;white-space:nowrap}
+.wip{color:var(--soft);font-size:13px;font-weight:600;border:1px dashed var(--line);border-radius:99px;padding:2px 10px;white-space:nowrap}
+footer{padding:30px 0 50px;color:var(--soft);font-size:14px;border-top:1px solid var(--line)}
+.vh{font-size:15px;margin:18px 0 10px;color:var(--soft);font-weight:600}
+.ytl{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.yts{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.yt{position:relative;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#000;padding:0;cursor:pointer;display:block;width:100%;color:#fff;font:inherit;text-align:left}
+.yt.long{aspect-ratio:16/9}.yt.short{aspect-ratio:9/16}
+.yt img{width:100%;height:100%;object-fit:cover;display:block;opacity:.9}
+.yt .play{position:absolute;left:50%;top:50%;width:62px;height:44px;margin:-22px 0 0 -31px;background:#e33;border-radius:12px}
+.yt .play:after{content:"";position:absolute;left:25px;top:13px;border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff}
+.yt .t{position:absolute;left:0;right:0;bottom:0;padding:24px 12px 10px;font-size:14px;font-weight:600;background:linear-gradient(transparent,rgba(0,0,0,.85))}
+.yt iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.ytgo{margin-top:14px;font-size:14px}
+</style>
+</head>
+<body>
+<div class="w">
+<header>
+  <h1>Ali</h1>
+  <p class="intro">Je construis des sites pour les petits commerces, de Bamako à Antalya. J'écris aussi des livres et je fais des jeux Roblox. Tout est ici.</p>
+  <nav><a href="#sites">Sites et services</a><a href="#livres">Livres</a><a href="#jeux">Jeux</a><a href="#videos">Vidéos</a><a href="#chantier">En chantier</a><a href="#suivre">Me suivre</a></nav>
+  <a class="wa" href="https://wa.me/905074970424?text=Bonjour%20Ali%2C%20j%27ai%20vu%20vos%20sites%20et%20je%20voudrais%20en%20savoir%20plus." target="_blank" rel="noopener">M'écrire sur WhatsApp</a>
+</header>
+
+<section id="sites">
+  <h2>Sites et services</h2>
+  <p class="sub">Sous le nom Ali Stüdyo : menus en ligne, sites d'une page, sites avec abonnement, applications de gestion sur mesure, modèles à télécharger, affiches. Quelques exemples à ouvrir sur ton téléphone.</p>
+  <div class="cards">
+    <a class="card" href="https://bonap.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/bonap.jpg" alt="Menu Bonap" loading="lazy"><div><b>Bonap</b><p>Le menu en ligne des restaurants, avec QR code et commande sur WhatsApp.</p><span class="go">Voir</span></div></a>
+    <a class="card" href="https://villa-3d.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/villa.jpg" alt="Villa en 3D" loading="lazy"><div><b>Villa en 3D</b><p>Un site qui fait tourner la maison quand on fait défiler.</p><span class="go">Voir</span></div></a>
+    <a class="card" href="https://jus-exemple.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/jus.jpg" alt="Jus maison" loading="lazy"><div><b>Jus maison</b><p>Une bouteille qui tourne, 3 parfums, commande sur WhatsApp.</p><span class="go">Voir</span></div></a>
+    <a class="card" href="https://uyelik-demo.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/abonnement.jpg" alt="Site avec abonnement" loading="lazy"><div><b>Site avec abonnement</b><p>Formules au mois ou à l'année, espace membre et page admin. Démo : une salle de sport.</p><span class="go">Voir</span></div></a>
+    <a class="card" href="https://boutique.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/boutique.jpg" alt="Boutique de modèles" loading="lazy"><div><b>Boutique de modèles</b><p>Kits pour restaurants (menu, carte QR, affiche, stories) à modifier soi-même. Paiement Orange Money, téléchargement direct.</p><span class="go">Voir</span></div></a>
+    <a class="card" href="https://filo-defteri-demo.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/filo.jpg" alt="Gestion pour transporteur" loading="lazy"><div><b>Gestion de camions</b><p>Application sur mesure : voyages, comptes clients, gasoil, entretien, salaires, export Excel. Démo en turc.</p><span class="go">Voir</span></div></a>
+    <a class="card" href="https://lavage-auto-exemple.ali-studyo.workers.dev" target="_blank" rel="noopener"><img src="img/lavage.jpg" alt="Lavage auto" loading="lazy"><div><b>Lavage auto</b><p>Tarifs, réservation sur WhatsApp et carte de fidélité.</p><span class="go">Voir</span></div></a>
+  </div>
+  <div class="list" style="margin-top:16px">
+    <a class="row" href="https://ali-studyo.pages.dev" target="_blank" rel="noopener"><b>Ali Stüdyo <span>· tous mes services</span></b><i>Ouvrir</i></a>
+    <a class="row" href="https://www.fiverr.com/badarousss/build-a-one-page-website-for-your-small-business-or-trade" target="_blank" rel="noopener"><b>Fiverr <span>· site d'une page (en anglais)</span></b><i>Commander</i></a>
+    <a class="row" href="https://www.fiverr.com/badarousss/create-a-mobile-qr-code-menu-for-your-restaurant-or-cafe" target="_blank" rel="noopener"><b>Fiverr <span>· menu QR pour restaurant</span></b><i>Commander</i></a>
+    <a class="row" href="https://www.fiverr.com/badarousss/design-a-restaurant-flyer-poster-or-menu" target="_blank" rel="noopener"><b>Fiverr <span>· affiche, flyer, menu</span></b><i>Commander</i></a>
+    <a class="row" href="https://comeup.com/fr/service/566756/creer-le-menu-en-ligne-de-votre-restaurant-avec-un-qr-code-pour-les-tables" target="_blank" rel="noopener"><b>ComeUp <span>· menu QR, site, affiche</span></b><i>Commander</i></a>
+    <a class="row" href="https://bionluk.com/darkaly" target="_blank" rel="noopener"><b>Bionluk <span>· en Turquie</span></b><i>Voir</i></a>
+  </div>
+</section>
+
+<section id="livres">
+  <h2>Mes livres</h2>
+  <p class="sub">Sur Amazon, en ebook et en papier.</p>
+  <div class="books">
+    <a class="book" href="https://www.amazon.fr/dp/B0HQ1KH6S7" target="_blank" rel="noopener"><img src="img/malien.jpg" alt="Cuisine malienne" loading="lazy"><b>Cuisine malienne <span class="tag">le + vendu</span></b><small>Ebook · FR</small></a>
+    <a class="book" href="https://www.amazon.com/dp/B0HS2JGF8H" target="_blank" rel="noopener"><img src="img/malian_en.jpg" alt="Malian Cooking" loading="lazy"><b>Malian Cooking</b><small>Ebook · EN</small></a>
+    <a class="book" href="https://www.amazon.fr/dp/B0HS2LHLX3" target="_blank" rel="noopener"><img src="img/senegal.jpg" alt="Cuisine sénégalaise" loading="lazy"><b>Cuisine sénégalaise</b><small>Ebook · FR</small></a>
+    <a class="book" href="https://www.amazon.fr/dp/B0HS7C7B3J" target="_blank" rel="noopener"><img src="img/ivoire.jpg" alt="Cuisine ivoirienne" loading="lazy"><b>Cuisine ivoirienne</b><small>Ebook · FR</small></a>
+    <a class="book" href="https://www.amazon.fr/dp/B0HS6HXRR3" target="_blank" rel="noopener"><img src="img/cameroun.jpg" alt="Cuisine camerounaise" loading="lazy"><b>Cuisine camerounaise</b><small>Ebook · FR</small></a>
+    <a class="book" href="https://www.amazon.fr/dp/B0HPH9FBHB" target="_blank" rel="noopener"><img src="img/seniors1.jpg" alt="Jeux de mémoire pour seniors, spécial cuisine" loading="lazy"><b>Jeux de mémoire : spécial cuisine</b><small>Livre papier · FR</small></a>
+    <a class="book" href="https://www.amazon.fr/dp/B0HPKD8NTP" target="_blank" rel="noopener"><img src="img/seniors2.jpg" alt="Jeux de mémoire, nostalgie des années 60-70" loading="lazy"><b>Jeux de mémoire : années 60-70</b><small>Livre papier · FR</small></a>
+    <a class="book" href="https://www.amazon.fr/dp/B0HS3X1BBD" target="_blank" rel="noopener"><img src="img/noel.jpg" alt="Jeux de Noël pour seniors" loading="lazy"><b>Jeux de Noël pour seniors</b><small>Livre relié · FR</small></a>
+  </div>
+</section>
+
+<section id="jeux">
+  <h2>Mes jeux Roblox</h2>
+  <p class="sub">Je les fais moi-même, avec une petite communauté sur Discord.</p>
+  <div class="cards">
+    <a class="card" href="https://www.roblox.com/games/105724062856091" target="_blank" rel="noopener"><img src="img/soul.jpg" alt="Soul Campaign" loading="lazy" style="object-position:center"><div><b>Soul Campaign</b><p>Jeu d'action inspiré de Bleach : shinigamis, zanpakutō, combats.</p><span class="go">Jouer sur Roblox</span></div></a>
+    <a class="card" href="https://discord.gg/bA3EAg8tT8" target="_blank" rel="noopener"><div><b>Le Discord de Soul Campaign</b><p>Les nouveautés du jeu, les retours des joueurs, les annonces.</p><span class="go">Rejoindre</span></div></a>
+    <a class="card" href="https://www.fiverr.com/badarousss/create-roblox-combat-animations-and-vfx-for-your-game" target="_blank" rel="noopener"><img src="img/roblox_vfx.jpg" alt="Effets de combat Roblox" loading="lazy" style="object-position:center"><div><b>Animations et effets pour ton jeu</b><p>Attaques, effets de combat et petites scènes pour les jeux Roblox, comme dans Soul Campaign.</p><span class="go">Commander sur Fiverr</span></div></a>
+    <div class="card"><div><b>Catch a Spirit</b><p>Mon 2e jeu : on attrape des esprits, on les garde… ou on les vole aux autres.</p><span class="wip" style="display:inline-block;margin-top:10px">en préparation</span></div></div>
+  </div>
+</section>
+
+<section id="videos">
+  <h2>Ma chaîne YouTube</h2>
+  <p class="sub">Des histoires animées en 3D, avec voix et sous-titres, que je fabrique moi-même en code.</p>
+  <h3 class="vh">Les histoires longues</h3>
+  <div class="ytl"><button class="yt long" data-id="qxEQBRyUztA" aria-label="Lire : Ma belle-mère m'a chassée le jour de l'enterrement de mon père"><img src="img/chassee.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Ma belle-mère m'a chassée le jour de l'enterrement de mon père</span></button><button class="yt long" data-id="dhUHGZvUC2c" aria-label="Lire : Le seul du quartier sans talent… jusqu'à dimanche"><img src="https://i.ytimg.com/vi/dhUHGZvUC2c/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Le seul du quartier sans talent… jusqu'à dimanche</span></button></div>
+  <h3 class="vh">Les Shorts</h3>
+  <div class="yts"><button class="yt short" data-id="8T7AMECnQuI" aria-label="Lire : Tout le monde est en retard… sauf moi"><img src="https://i.ytimg.com/vi/8T7AMECnQuI/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Tout le monde est en retard… sauf moi</span></button><button class="yt short" data-id="e4rLwQvZzC0" aria-label="Lire : Tout le monde éternue ATCHOUMBA"><img src="https://i.ytimg.com/vi/e4rLwQvZzC0/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Tout le monde éternue ATCHOUMBA</span></button><button class="yt short" data-id="q_x5rpbRyr8" aria-label="Lire : C'est moi le plus fort"><img src="https://i.ytimg.com/vi/q_x5rpbRyr8/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">C'est moi le plus fort</span></button><button class="yt short" data-id="RlRt_KIBsNA" aria-label="Lire : Tout le monde crie… sauf moi"><img src="https://i.ytimg.com/vi/RlRt_KIBsNA/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Tout le monde crie… sauf moi</span></button><button class="yt short" data-id="Oc_UY8D4row" aria-label="Lire : Mon IA crée un jeu Roblox"><img src="https://i.ytimg.com/vi/Oc_UY8D4row/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Mon IA crée un jeu Roblox</span></button><button class="yt short" data-id="j_Hd1CkDG4o" aria-label="Lire : Si tu mens, ton ombre part sans toi"><img src="https://i.ytimg.com/vi/j_Hd1CkDG4o/hqdefault.jpg" alt="" loading="lazy"><span class="play"></span><span class="t">Si tu mens, ton ombre part sans toi</span></button></div>
+  <p class="ytgo"><a href="https://www.youtube.com/@zaQxxx?sub_confirmation=1" target="_blank" rel="noopener">S'abonner à la chaîne</a> · <a href="https://www.tiktok.com/@zaqxxx2" target="_blank" rel="noopener">Me suivre sur TikTok</a></p>
+</section>
+
+<section id="chantier">
+  <h2>En chantier</h2>
+  <p class="sub">Ce que je construis en ce moment, pas encore prêt à montrer.</p>
+  <div class="list">
+    <div class="row"><b>Robot de trading <span>· il teste ses stratégies sur l'or</span></b><span class="wip">en cours</span></div>
+    <div class="row"><b>Mon assistant IA <span>· pour m'aider au quotidien</span></b><span class="wip">en cours</span></div>
+  </div>
+</section>
+
+<section id="suivre">
+  <h2>Me suivre</h2>
+  <div class="list" style="margin-top:14px">
+    <a class="row" href="https://www.pinterest.com/fake10bad/" target="_blank" rel="noopener"><b>Pinterest <span>· mes livres et recettes</span></b><i>Suivre</i></a>
+    <a class="row" href="https://www.linkedin.com/in/badara-ali-goita-a623502bb" target="_blank" rel="noopener"><b>LinkedIn</b><i>Voir</i></a>
+  </div>
+</section>
+
+<footer>Ali · Antalya</footer>
+</div>
+<script>document.querySelectorAll('.yt').forEach(b=>b.addEventListener('click',()=>{if(b.querySelector('iframe'))return;const f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';f.allowFullscreen=true;b.innerHTML='';b.appendChild(f);}))</script>
+</body>
+</html>
